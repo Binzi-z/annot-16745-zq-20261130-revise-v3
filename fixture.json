@@ -1,0 +1,43 @@
+{
+  "title": "微型安全执行清单的证明携带型检查器",
+  "cases": [
+    {
+      "id": "reference",
+      "input": {
+        "blocks": [
+          "head",
+          "loop",
+          "emit"
+        ],
+        "certified": [
+          "head",
+          "loop",
+          "emit"
+        ],
+        "back": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "boundary",
+      "input": {
+        "blocks": [
+          "head",
+          "loop",
+          "emit"
+        ],
+        "certified": [
+          "head",
+          "emit"
+        ],
+        "back": [
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "exercise": "循环证书缺一项时不能把位置上的安全标记传播到公开出口"
+}
